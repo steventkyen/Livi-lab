@@ -9,6 +9,12 @@
       "id": "grade7-percent-challenge",
       "title": "Grade 7 • Percent Challenge",
       "file": "bank-percent-challenge.json"
+    },
+    {
+      "id": "grade6-dragon-genetics",
+      "title": "Grade 6 • Dragon Genetics and Genomics",
+      "file": "bank-dragon-genetics.json",
+      "subject": "science"
     }
   ]
 }

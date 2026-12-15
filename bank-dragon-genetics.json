@@ -1,0 +1,383 @@
+{
+  "schema_version": 1,
+  "title": "Grade 6 • Dragon Genetics and Genomics",
+  "alignment_note": "32 original practice questions inspired by the concepts in the provided Dragon Genetics Lab PDF; not copied from its worksheet. Simplified imaginary dragon inheritance models.",
+  "questions": [
+    {
+      "id": "DRAGON6-001",
+      "topic": "Genes and traits",
+      "type": "multiple_choice",
+      "prompt": "In a dragon model, what is a gene?",
+      "options": [
+        "A segment of DNA with instructions related to a trait",
+        "A visible feature only",
+        "A single parent",
+        "The number of offspring"
+      ],
+      "correct_option": 0,
+      "explanation": "Genes are parts of DNA that carry instructions; traits can also be influenced by the environment."
+    },
+    {
+      "id": "DRAGON6-002",
+      "topic": "Genes and traits",
+      "type": "multiple_choice",
+      "prompt": "Which is a phenotype in a dragon model?",
+      "options": [
+        "Hh",
+        "h",
+        "Having horns",
+        "A pair of alleles"
+      ],
+      "correct_option": 2,
+      "explanation": "A phenotype is an observable characteristic."
+    },
+    {
+      "id": "DRAGON6-003",
+      "topic": "Genes and traits",
+      "type": "short_text",
+      "prompt": "Explain the difference between a genotype and a phenotype using horned dragons.",
+      "sample_answer": "A genotype is the allele pair, such as Hh. A phenotype is the observable trait, such as having horns.",
+      "explanation": "A genotype describes genetic variants; a phenotype describes a trait you can observe."
+    },
+    {
+      "id": "DRAGON6-004",
+      "topic": "Genes and traits",
+      "type": "multiple_choice",
+      "prompt": "In a simplified dragon model, what is an allele?",
+      "options": [
+        "A version of a gene",
+        "A type of Punnett square",
+        "A young dragon",
+        "A body part"
+      ],
+      "correct_option": 0,
+      "explanation": "Alleles are versions of a gene."
+    },
+    {
+      "id": "DRAGON6-005",
+      "topic": "Genes and traits",
+      "type": "short_text",
+      "prompt": "A dragon has genotype Hh and shows horns. What do H and h represent?",
+      "sample_answer": "H and h are two alleles of a gene related to the horn trait.",
+      "explanation": "The pair Hh is a genotype; this model treats H as dominant."
+    },
+    {
+      "id": "DRAGON6-006",
+      "topic": "Alleles and inheritance",
+      "type": "multiple_choice",
+      "prompt": "If H is dominant for horns and h is recessive for no horns, which genotype has no horns?",
+      "options": [
+        "HH",
+        "Hh",
+        "hh",
+        "Both HH and Hh"
+      ],
+      "correct_option": 2,
+      "explanation": "Only hh has no dominant H allele in this simplified model."
+    },
+    {
+      "id": "DRAGON6-007",
+      "topic": "Alleles and inheritance",
+      "type": "multiple_choice",
+      "prompt": "Which allele pair is heterozygous?",
+      "options": [
+        "TT",
+        "tt",
+        "Tt",
+        "Neither"
+      ],
+      "correct_option": 2,
+      "explanation": "Heterozygous means two different alleles for the gene."
+    },
+    {
+      "id": "DRAGON6-008",
+      "topic": "Alleles and inheritance",
+      "type": "multiple_choice",
+      "prompt": "Which allele pair is homozygous recessive?",
+      "options": [
+        "AA",
+        "Aa",
+        "aa",
+        "A-"
+      ],
+      "correct_option": 2,
+      "explanation": "Homozygous recessive means two copies of the recessive allele."
+    },
+    {
+      "id": "DRAGON6-009",
+      "topic": "Alleles and inheritance",
+      "type": "short_text",
+      "prompt": "Why can an Hh dragon have horns even though it carries h?",
+      "sample_answer": "In this simple dominant/recessive model, one dominant H allele is enough for horns to appear.",
+      "explanation": "The recessive h allele can still be passed to offspring."
+    },
+    {
+      "id": "DRAGON6-010",
+      "topic": "Alleles and inheritance",
+      "type": "multiple_choice",
+      "prompt": "A dragon parent has genotype Tt. Which allele can it pass to one offspring for this gene?",
+      "options": [
+        "Only T",
+        "Only t",
+        "Either T or t",
+        "Both T and t together as one allele"
+      ],
+      "correct_option": 2,
+      "explanation": "For this gene, an offspring receives one of the two parental alleles."
+    },
+    {
+      "id": "DRAGON6-011",
+      "topic": "Alleles and inheritance",
+      "type": "multiple_choice",
+      "prompt": "In a cross of aa × AA, what genotype will each offspring have in this simple model?",
+      "options": [
+        "AA",
+        "Aa",
+        "aa",
+        "Aaa"
+      ],
+      "correct_option": 1,
+      "explanation": "One parent supplies a and the other supplies A."
+    },
+    {
+      "id": "DRAGON6-012",
+      "topic": "Alleles and inheritance",
+      "type": "short_text",
+      "prompt": "A dragon is homozygous for a recessive trait. Describe its two alleles.",
+      "sample_answer": "It has two copies of the recessive allele, such as hh.",
+      "explanation": "Homo means the alleles match; recessive means both are lowercase in this model."
+    },
+    {
+      "id": "DRAGON6-013",
+      "topic": "Punnett squares",
+      "type": "multiple_choice",
+      "prompt": "For a cross Hh × hh, what fraction of the four equally likely Punnett-square boxes is Hh?",
+      "options": [
+        "0 of 4",
+        "1 of 4",
+        "2 of 4",
+        "4 of 4"
+      ],
+      "correct_option": 2,
+      "explanation": "The first parent can pass H or h; the second passes h. Two boxes are Hh."
+    },
+    {
+      "id": "DRAGON6-014",
+      "topic": "Punnett squares",
+      "type": "multiple_choice",
+      "prompt": "For a cross Hh × Hh, which genotype is expected in one of four Punnett-square boxes?",
+      "options": [
+        "HH",
+        "hh only",
+        "Hh only",
+        "No genotypes are possible"
+      ],
+      "correct_option": 0,
+      "explanation": "The four boxes are HH, Hh, Hh, and hh."
+    },
+    {
+      "id": "DRAGON6-015",
+      "topic": "Punnett squares",
+      "type": "multiple_choice",
+      "prompt": "For a cross TT × tt, what fraction of offspring is predicted to have genotype Tt?",
+      "options": [
+        "0%",
+        "25%",
+        "50%",
+        "100%"
+      ],
+      "correct_option": 3,
+      "explanation": "Each offspring receives T from one parent and t from the other."
+    },
+    {
+      "id": "DRAGON6-016",
+      "topic": "Punnett squares",
+      "type": "short_text",
+      "prompt": "List all four allele pairs in a Punnett square for Hh × Hh.",
+      "sample_answer": "HH, Hh, Hh, and hh.",
+      "explanation": "Each parent contributes either H or h to each possible combination."
+    },
+    {
+      "id": "DRAGON6-017",
+      "topic": "Punnett squares",
+      "type": "multiple_choice",
+      "prompt": "For an Aa × aa cross, what percent of offspring is predicted to be aa?",
+      "options": [
+        "0%",
+        "25%",
+        "50%",
+        "100%"
+      ],
+      "correct_option": 2,
+      "explanation": "The four boxes are Aa, aa, Aa, aa."
+    },
+    {
+      "id": "DRAGON6-018",
+      "topic": "Punnett squares",
+      "type": "short_text",
+      "prompt": "What do the four boxes in a simple Punnett square represent?",
+      "sample_answer": "They show possible allele combinations for offspring from the two parents.",
+      "explanation": "For these examples, the boxes indicate predicted possibilities, not four actual babies."
+    },
+    {
+      "id": "DRAGON6-019",
+      "topic": "Predicting traits",
+      "type": "multiple_choice",
+      "prompt": "In this model, red tail T is dominant over yellow tail t. What color tail is expected for Tt?",
+      "options": [
+        "Yellow",
+        "Red",
+        "Half red and half yellow",
+        "No tail color"
+      ],
+      "correct_option": 1,
+      "explanation": "The dominant T allele produces red in this simplified model."
+    },
+    {
+      "id": "DRAGON6-020",
+      "topic": "Predicting traits",
+      "type": "multiple_choice",
+      "prompt": "A yellow-tail dragon has genotype tt. A red-tail dragon has genotype Tt. What fraction of offspring is predicted to have yellow tails?",
+      "options": [
+        "0%",
+        "25%",
+        "50%",
+        "100%"
+      ],
+      "correct_option": 2,
+      "explanation": "For Tt × tt, two of four combinations are tt."
+    },
+    {
+      "id": "DRAGON6-021",
+      "topic": "Predicting traits",
+      "type": "multiple_choice",
+      "prompt": "If fire-breathing A is dominant over a, which cross guarantees every offspring is Aa?",
+      "options": [
+        "AA × aa",
+        "Aa × Aa",
+        "aa × aa",
+        "AA × AA"
+      ],
+      "correct_option": 0,
+      "explanation": "AA contributes A and aa contributes a every time."
+    },
+    {
+      "id": "DRAGON6-022",
+      "topic": "Predicting traits",
+      "type": "short_text",
+      "prompt": "Two dragons both have genotype Mm. In this model M means four toes and is dominant. Can their offspring have three toes? Explain.",
+      "sample_answer": "Yes. Each parent may pass m, producing mm, which has three toes in this model.",
+      "explanation": "The Mm × Mm square contains one mm box out of four."
+    },
+    {
+      "id": "DRAGON6-023",
+      "topic": "Predicting traits",
+      "type": "multiple_choice",
+      "prompt": "If blue body E is dominant and green body e is recessive, what phenotype is predicted for Ee?",
+      "options": [
+        "Green body",
+        "Blue body",
+        "Striped body",
+        "No prediction can be made in the stated model"
+      ],
+      "correct_option": 1,
+      "explanation": "The E allele is dominant in this stated model."
+    },
+    {
+      "id": "DRAGON6-024",
+      "topic": "Predicting traits",
+      "type": "short_text",
+      "prompt": "A father dragon is aa for fire-breathing. What allele can he pass for this gene, and why?",
+      "sample_answer": "He can pass only a because both of his alleles are a.",
+      "explanation": "A parent contributes one of its two alleles for the gene."
+    },
+    {
+      "id": "DRAGON6-025",
+      "topic": "Chance and evidence",
+      "type": "multiple_choice",
+      "prompt": "A Punnett square predicts a 25% chance of hh offspring. What does that mean?",
+      "options": [
+        "Exactly one in every four actual babies must be hh",
+        "Each offspring has a 1 in 4 predicted chance of hh",
+        "hh is impossible",
+        "The first baby must be hh"
+      ],
+      "correct_option": 1,
+      "explanation": "Probability does not guarantee an exact pattern in a small family."
+    },
+    {
+      "id": "DRAGON6-026",
+      "topic": "Chance and evidence",
+      "type": "short_text",
+      "prompt": "A square predicts 50% horned offspring. All three hatchlings have horns. Is the square necessarily wrong? Explain.",
+      "sample_answer": "No. A 50% chance applies to each hatchling; a small group may differ from the predicted proportion.",
+      "explanation": "Predicted probabilities describe likelihood, not a required outcome for a few offspring."
+    },
+    {
+      "id": "DRAGON6-027",
+      "topic": "Chance and evidence",
+      "type": "multiple_choice",
+      "prompt": "A dragon model uses one gene for wing color. What is a limitation of that model for real organisms?",
+      "options": [
+        "All real traits always depend on one gene",
+        "Some real traits can depend on many genes and environment",
+        "Genes never affect traits",
+        "Parents never pass DNA to offspring"
+      ],
+      "correct_option": 1,
+      "explanation": "Simple dominant/recessive examples help practice inheritance but do not describe every real trait."
+    },
+    {
+      "id": "DRAGON6-028",
+      "topic": "Chance and evidence",
+      "type": "short_text",
+      "prompt": "Why does a coin flip work as a model for which allele an Hh parent passes on?",
+      "sample_answer": "A coin has two equally likely outcomes, like the two allele choices H or h in this simplified model.",
+      "explanation": "The coin models chance; it does not change a dragon’s genes."
+    },
+    {
+      "id": "DRAGON6-029",
+      "topic": "Genetics and genomics",
+      "type": "multiple_choice",
+      "prompt": "Which best describes a genome?",
+      "options": [
+        "All of an organism’s genetic material",
+        "One observable trait",
+        "One box of a Punnett square",
+        "A single recessive allele"
+      ],
+      "correct_option": 0,
+      "explanation": "A genome is the full set of genetic material, including many genes."
+    },
+    {
+      "id": "DRAGON6-030",
+      "topic": "Genetics and genomics",
+      "type": "short_text",
+      "prompt": "How is studying a genome broader than studying one gene for horn shape?",
+      "sample_answer": "A genome includes all of an organism’s genetic material; one gene is just a part of it.",
+      "explanation": "Genomics can examine many genes and other DNA together."
+    },
+    {
+      "id": "DRAGON6-031",
+      "topic": "Genetics and genomics",
+      "type": "multiple_choice",
+      "prompt": "Which question is most about genomics rather than one simplified allele pair?",
+      "options": [
+        "Which allele can an Hh parent pass?",
+        "How do many DNA regions together relate to several traits?",
+        "What is the answer in one Punnett square box?",
+        "Is h uppercase?"
+      ],
+      "correct_option": 1,
+      "explanation": "Genomics examines an organism’s genetic material on a broader scale."
+    },
+    {
+      "id": "DRAGON6-032",
+      "topic": "Genetics and genomics",
+      "type": "short_text",
+      "prompt": "Why should a dragon Punnett-square prediction be called a model?",
+      "sample_answer": "It simplifies inheritance to explore possible outcomes; real traits may involve multiple genes and the environment.",
+      "explanation": "Models help explain patterns while leaving out some real-world complexity."
+    }
+  ]
+}
