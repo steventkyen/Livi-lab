@@ -1,21 +1,45 @@
-# Math Lab · multiple question banks
+# Math Lab
 
-Math Lab is a static iPad and laptop practice app. It includes 100 original Grade 7 proportional relationships and percentages questions, 15 Percent Challenge questions, and 32 original Grade 6 Dragon Genetics and Genomics questions (20 multiple choice and 12 short written). The dragon questions use the concepts in the provided Dragon Genetics Lab PDF; the questions are newly written. These are simplified dragon inheritance models, not claims that all real traits work through a single gene.
+Math Lab is a practice app for iPad and laptop. Open the app using the site address shown under **Settings → Pages** in this repository.
 
-## Publish the update to your existing GitHub Pages site
+## Question banks
 
-In your `steventkyen/Livi-lab` repository, upload these five files from this package to the **same root folder** as your existing `index.html`: `index.html`, `sw.js`, `banks.json`, `bank-percent-challenge.json`, and `bank-dragon-genetics.json`. Replace existing files of the same names and commit all five. Keep your existing `bank.json`, `manifest.webmanifest`, and icons. The new `banks.json` lists all three bank files. Open the Pages URL shown in the repository Settings → Pages after deployment, then reopen your Home Screen app. A renamed project repository normally uses `/Livi-lab/`, but check the address shown in Settings → Pages. The new service worker uses version `math-lab-github-v11`.
+| Tab | Bank | Questions |
+| --- | --- | ---: |
+| Math Practice | Grade 7 Proportional Relationships and Percentages | 100 |
+| Math Practice | Grade 7 Percent Challenge | 15 |
+| Science Practice | Grade 6 Dragon Genetics and Genomics | 32 |
 
-For a new repository, upload all files in this package (not the ZIP itself) to the root and publish GitHub Pages from the `main` branch and `/(root)`.
+The science bank includes 20 multiple choice and 12 short written questions. Its fictional dragon examples cover alleles, inherited traits, and Punnett squares.
 
-## Choose or add a bank
+## How to practice
 
-Tap **Math Practice** or **Science Practice** to switch subjects, then use the **Question bank** dropdown above **Choose a topic** to switch banks within that subject. Your practice progress is stored separately for each bank in this browser on this device. The Practice page shows answers scored, correct or self-rated-correct accuracy, and a missed-question log with your last wrong answer, the correct answer, and a Practice again button. Wrong answers remain in the log even after a later correct attempt. Each scored answer is added to Answer history with its date and time, question, answer entered, result, and correct or sample answer. Use Export history to download the selected bank’s entire answer log. Earlier answers cannot be given historical timestamps. Reset progress clears counts, the missed log, and answer history for the selected bank after confirmation. The existing 100-question bank uses its original progress storage, so updating the app should keep that progress. Answers and scores are not sent to GitHub or shared with another device.
+1. Choose **Math Practice** or **Science Practice**.
+2. Select a question bank and, if you like, a topic.
+3. Enter or select your answer and tap **Check answer**.
 
-To add another bank from the iPad, open **Question bank → Add bank from JSON**, choose a bank file, and name it. You can edit and practice it immediately on that iPad. To make it available on other devices, tap **Export selected bank** and **Export banks.json**, then upload both downloaded files to the GitHub repository root and commit. Each published bank has its own JSON filename and entry in `banks.json`. Science catalog entries include `"subject":"science"`; entries without this field appear under Math Practice. Add a new bank while viewing the subject tab where you want it to appear. Tap **Check for updates** on other devices after deployment. Locally edited questions are not published until you export and commit them.
+The app grades numeric and multiple choice answers automatically. For a short written question, compare your response with the sample, then tap **I got it** or **Needs practice** to save your result.
 
-To update questions in an existing bank, select it, edit questions, tap **Export selected bank**, and replace that bank's JSON file in the repository. If a browser upload does not replace the file, use GitHub's file editor to replace its contents and commit. The app checks the published bank on launch when there are no local edits. **Check for updates** warns before replacing local edits.
+## Progress and offline use
 
-A bank JSON file needs an object with a nonempty `questions` array. Each question requires a unique string `id`, string `topic`, string `prompt`, and string `explanation`. Numeric questions use a numeric `answer` (optional `unit` and `display_answer`) and accept decimals or fractions within 0.011. Multiple choice questions use `"type":"multiple_choice"`, an `options` array of 2–8 strings, and zero-based `correct_option` (0 means the first choice). Short written questions use `"type":"short_text"` and a `sample_answer` string. The on-device editor supports all three formats. A catalog entry in `banks.json` has an `id`, display `title`, and root-level JSON `file`. Avoid student names and personal information: GitHub Pages publishes these files publicly.
+Each bank has its own progress, missed questions, and dated answer history. Use **Practice again** to retry a missed question, **Export history** to download your answer log, or **Reset progress** to clear the selected bank’s records.
 
-The first bank is embedded in the app so it can open offline before the external JSON files load. Other banks work offline on a device after they have been opened successfully at least once; their content is then stored in that browser. Clearing Safari site data removes local edits and progress.
+Progress is saved in the browser on the device you use. If you switch from your iPad to your laptop, each will have its own progress. Open a question bank while online before using it offline.
+
+## Update a question bank
+
+1. Select the bank and open **Question bank** to edit it. To create another bank, first open the subject tab where it belongs, then choose **Question bank → Add bank from JSON**.
+2. Choose **Export selected bank** and commit the downloaded JSON file to the repository root. For a new bank, also choose **Export banks.json** and commit that file.
+3. After GitHub Pages deploys, open the app and choose **Check for updates** to load the published questions.
+
+Each bank file contains a `questions` array. Each question needs a unique `id`, a `topic`, a `prompt`, and an `explanation`.
+
+| Answer format | Required fields |
+| --- | --- |
+| Numeric | `answer` as a number |
+| Multiple choice | `"type": "multiple_choice"`, `options` with 2–8 choices, and `correct_option` with `0` for the first choice |
+| Short written | `"type": "short_text"` and `sample_answer` |
+
+Each entry in `banks.json` has an `id`, a `title`, and a `file`. Set `"subject": "science"` for banks that belong under **Science Practice**. Other banks appear under **Math Practice**.
+
+Published question banks are public. Keep student names and responses out of the repository.
