@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "title": "Grade 7 • Percent Challenge",
-  "alignment_note": "Original Grade 7 percent and proportional relationship practice; no questions copied from Amplify or IXL.",
+  "alignment_note": "Grade 7 percent practice with original questions and review questions from supplied practice material.",
   "questions": [
     {
       "id": "CHALLENGE-001",
@@ -152,6 +152,306 @@
       "display_answer": "40 meters",
       "unit": "meters",
       "explanation": "30 ÷ 0.75 = 40 meters. The whole amount aligns with 100%."
+    },
+    {
+      "id": "PERCENT-REVIEW-001",
+      "topic": "Tax and tip",
+      "difficulty": "medium",
+      "prompt": "Tommy took one of his friends out to dinner. The dinner cost $100 and he paid 3% sales tax. If Tommy left an 18% tip on the $100, how much in total did he pay?",
+      "answer": 121.0,
+      "display_answer": "$121.00",
+      "unit": "dollars",
+      "explanation": "Tax and tip are both based on $100.00. Multiply by 1.21 to get $121.00."
+    },
+    {
+      "id": "PERCENT-REVIEW-002",
+      "topic": "Successive percent changes",
+      "difficulty": "medium",
+      "prompt": "A garden store bought a fountain at a cost of $995.66 and marked it up 100%. Later on, the store marked it down 25%. What was the discount price?",
+      "answer": 1493.49,
+      "display_answer": "$1,493.49",
+      "unit": "dollars",
+      "explanation": "Multiply $995.66 by 2 for the markup, then by 0.75 to apply the discount. Round the result to $1,493.49."
+    },
+    {
+      "id": "PERCENT-REVIEW-003",
+      "topic": "Successive percent changes",
+      "difficulty": "medium",
+      "prompt": "Originally, a department store bought a set of dishes at a cost of $57.68 and marked it up 125%. After a month, the set of dishes had not sold, so the store marked it down 50%. What was the discounted price?",
+      "answer": 64.89,
+      "display_answer": "$64.89",
+      "unit": "dollars",
+      "explanation": "Multiply $57.68 by 2.25 for the markup, then by 0.5 to apply the discount. Round the result to $64.89."
+    },
+    {
+      "id": "PERCENT-REVIEW-004",
+      "topic": "Successive percent changes",
+      "difficulty": "medium",
+      "prompt": "A convenience store purchased a magazine and marked it up 100% from the original cost of $2.30. A week later, the store placed the magazine on sale for 50% off. What was the discount price?",
+      "answer": 2.3,
+      "display_answer": "$2.30",
+      "unit": "dollars",
+      "explanation": "Multiply $2.30 by 2 for the markup, then by 0.5 to apply the discount. Round the result to $2.30."
+    },
+    {
+      "id": "PERCENT-REVIEW-005",
+      "topic": "Tax and tip",
+      "difficulty": "medium",
+      "prompt": "Steven and his family ordered a meal that cost $136.50. Steven paid 14% sales tax and left a 20% tip on $136.50. What was the total cost?",
+      "answer": 182.91,
+      "display_answer": "$182.91",
+      "unit": "dollars",
+      "explanation": "Tax and tip are both based on $136.50. Multiply by 1.34 to get $182.91."
+    },
+    {
+      "id": "PERCENT-REVIEW-006",
+      "topic": "Discount and tax",
+      "difficulty": "medium",
+      "prompt": "Mitchell went on a shopping trip to Kensington. He purchased a pair of headphones originally priced at $50 but discounted 60%. If sales tax in Kensington is 15%, what was the total cost?",
+      "answer": 23.0,
+      "display_answer": "$23.00",
+      "unit": "dollars",
+      "explanation": "Multiply $50.00 by 0.4 for the discount, then by 1.15 to add sales tax. Round the result to $23.00."
+    },
+    {
+      "id": "PERCENT-REVIEW-007",
+      "topic": "Discount and tax",
+      "difficulty": "medium",
+      "prompt": "Elijah bought a chest of drawers originally priced at $50.40 but on sale for 40% off. After 6.25% sales tax, what was the total cost?",
+      "answer": 32.13,
+      "display_answer": "$32.13",
+      "unit": "dollars",
+      "explanation": "Multiply $50.40 by 0.6 for the discount, then by 1.0625 to add sales tax. Round the result to $32.13."
+    },
+    {
+      "id": "PERCENT-REVIEW-008",
+      "topic": "Markup and tax",
+      "difficulty": "medium",
+      "prompt": "A leaf blower was marked up 150% from an original cost of $80. Last Friday, Lee bought the leaf blower and paid an additional 7.75% in sales tax. What was his total cost?",
+      "answer": 215.5,
+      "display_answer": "$215.50",
+      "unit": "dollars",
+      "explanation": "Multiply $80.00 by 2.5 for the markup, then by 1.0775 to add sales tax. Round the result to $215.50."
+    },
+    {
+      "id": "PERCENT-REVIEW-009",
+      "topic": "Discount and tax",
+      "difficulty": "medium",
+      "prompt": "Joe went shopping for a guitar in Fairfax. He purchased one originally priced at $240 but discounted 80%. If sales tax in Fairfax is 9.25%, what was the total cost?",
+      "answer": 52.44,
+      "display_answer": "$52.44",
+      "unit": "dollars",
+      "explanation": "Multiply $240.00 by 0.2 for the discount, then by 1.0925 to add sales tax. Round the result to $52.44."
+    },
+    {
+      "id": "PERCENT-REVIEW-010",
+      "topic": "Discount and tax",
+      "difficulty": "medium",
+      "prompt": "While visiting friends in Brookfield, Janet bought a bike lock that was marked down 20% from an original price of $8.75. If the sales tax in Brookfield is 7%, what was the total cost of the bike lock?",
+      "answer": 7.49,
+      "display_answer": "$7.49",
+      "unit": "dollars",
+      "explanation": "Multiply $8.75 by 0.8 for the discount, then by 1.07 to add sales tax. Round the result to $7.49."
+    },
+    {
+      "id": "PERCENT-REVIEW-011",
+      "topic": "Markup and tax",
+      "difficulty": "medium",
+      "prompt": "A bike shop in Belleville bought a mountain bike for $723 and marked it up 50% from the original cost. Later on, Andy purchased the mountain bike and paid Belleville sales tax of 14%. How much, including tax, did he pay for the mountain bike?",
+      "answer": 1236.33,
+      "display_answer": "$1,236.33",
+      "unit": "dollars",
+      "explanation": "Multiply $723.00 by 1.5 for the markup, then by 1.14 to add sales tax. Round the result to $1,236.33."
+    },
+    {
+      "id": "PERCENT-REVIEW-012",
+      "topic": "Markup and tax",
+      "difficulty": "medium",
+      "prompt": "A rake was marked up 25% from an original cost of $8.80. Last Friday, Dean bought the rake and paid an additional 3% in sales tax. What was his total cost?",
+      "answer": 11.33,
+      "display_answer": "$11.33",
+      "unit": "dollars",
+      "explanation": "Multiply $8.80 by 1.25 for the markup, then by 1.03 to add sales tax. Round the result to $11.33."
+    },
+    {
+      "id": "PERCENT-REVIEW-013",
+      "topic": "Markup and tax",
+      "difficulty": "medium",
+      "prompt": "A furniture store in Livingston purchased an arcade machine at a cost of $993 and marked it up 200%. Later on, Nicholas bought the arcade machine. If the sales tax in Livingston is 14%, how much did he pay in all?",
+      "answer": 3396.06,
+      "display_answer": "$3,396.06",
+      "unit": "dollars",
+      "explanation": "Multiply $993.00 by 3 for the markup, then by 1.14 to add sales tax. Round the result to $3,396.06."
+    },
+    {
+      "id": "PERCENT-REVIEW-014",
+      "topic": "Discount and tax",
+      "difficulty": "medium",
+      "prompt": "Avery bought a washing machine originally priced at $864.72 but on sale for 30% off. After 4% sales tax, what was the total cost? Round the sale price to the nearest cent before applying tax.",
+      "answer": 629.51,
+      "display_answer": "$629.51",
+      "unit": "dollars",
+      "explanation": "After the discount, $864.72 × 0.7 rounds to $605.30. Multiply that sale price by 1.04 and round to $629.51."
+    },
+    {
+      "id": "PERCENT-REVIEW-015",
+      "topic": "Markup and tax",
+      "difficulty": "medium",
+      "prompt": "A jewelry store bought a gold necklace and marked it up 110% from the original cost of $23.52. Later on, Dean purchased the gold necklace and paid 14.75% sales tax. How much, including tax, did he pay for the gold necklace?",
+      "answer": 56.68,
+      "display_answer": "$56.68",
+      "unit": "dollars",
+      "explanation": "Multiply $23.52 by 2.1 for the markup, then by 1.1475 to add sales tax. Round the result to $56.68."
+    },
+    {
+      "id": "PERCENT-REVIEW-016",
+      "topic": "Discount and tax",
+      "difficulty": "medium",
+      "prompt": "A set of cloth napkins was originally priced at $4.99, but Zack waited to buy it until it was 45% off. If he paid 15% sales tax on the sale price, how much did he pay in total? Round the sale price to the nearest cent before applying tax.",
+      "answer": 3.15,
+      "display_answer": "$3.15",
+      "unit": "dollars",
+      "explanation": "After the discount, $4.99 × 0.55 rounds to $2.74. Multiply that sale price by 1.15 and round to $3.15."
+    },
+    {
+      "id": "PERCENT-REVIEW-017",
+      "topic": "Discount and tax",
+      "difficulty": "medium",
+      "prompt": "Janice bought an antique clock originally priced at $967 but on sale for 5% off. After 1% sales tax, what was the total cost?",
+      "answer": 927.84,
+      "display_answer": "$927.84",
+      "unit": "dollars",
+      "explanation": "Multiply $967.00 by 0.95 for the discount, then by 1.01 to add sales tax. Round the result to $927.84."
+    },
+    {
+      "id": "PERCENT-REVIEW-018",
+      "topic": "Markup and tax",
+      "difficulty": "medium",
+      "prompt": "A store bought a hand-crafted toy chest at a cost of $921.60 and marked it up 115%. Sebastian bought it and paid 2% sales tax. What was his total cost?",
+      "answer": 2021.07,
+      "display_answer": "$2,021.07",
+      "unit": "dollars",
+      "explanation": "Multiply $921.60 by 2.15 for the markup, then by 1.02 to add sales tax. Round the result to $2,021.07."
+    },
+    {
+      "id": "PERCENT-REVIEW-019",
+      "topic": "Tax and tip",
+      "difficulty": "medium",
+      "prompt": "Brendan bought an iced tea that cost $4.06 plus 7% sales tax. If Brendan left an 18% tip on the $4.06, how much in total did he pay? Round the tax and tip separately to the nearest cent before adding.",
+      "answer": 5.07,
+      "display_answer": "$5.07",
+      "unit": "dollars",
+      "explanation": "The tax rounds to $0.28 and the tip rounds to $0.73. Add both to $4.06 to get $5.07."
+    },
+    {
+      "id": "PERCENT-REVIEW-020",
+      "topic": "Successive percent changes",
+      "difficulty": "medium",
+      "prompt": "A store purchased a digital camera and marked it up 100% from the original cost of $863.57. A week later, the store placed the digital camera on sale for 40% off. What was the discount price?",
+      "answer": 1036.28,
+      "display_answer": "$1,036.28",
+      "unit": "dollars",
+      "explanation": "Multiply $863.57 by 2 for the markup, then by 0.6 to apply the discount. Round the result to $1,036.28."
+    },
+    {
+      "id": "PERCENT-REVIEW-021",
+      "topic": "Tax and tip",
+      "difficulty": "medium",
+      "prompt": "Maggie took her dad out to lunch for his birthday. Their lunch cost $23, and the local sales tax is 9%. If Maggie left a 20% tip on the $23, how much in total did she pay?",
+      "answer": 29.67,
+      "display_answer": "$29.67",
+      "unit": "dollars",
+      "explanation": "Tax and tip are both based on $23.00. Multiply by 1.29 to get $29.67."
+    },
+    {
+      "id": "PERCENT-REVIEW-022",
+      "topic": "Discount and tax",
+      "difficulty": "medium",
+      "prompt": "A ceramic vase was originally priced at $100 but went on sale for 50% off. If Ernesto bought the ceramic vase and paid 12% sales tax, how much did he pay in total?",
+      "answer": 56.0,
+      "display_answer": "$56.00",
+      "unit": "dollars",
+      "explanation": "Multiply $100.00 by 0.5 for the discount, then by 1.12 to add sales tax. Round the result to $56.00."
+    },
+    {
+      "id": "PERCENT-REVIEW-023",
+      "topic": "Discount and tax",
+      "difficulty": "medium",
+      "prompt": "While Mike was visiting his sister in Arlington, he bought an aquarium that was marked down 60% from an original price of $100. If the sales tax in Arlington is 5%, what was the total cost of the aquarium?",
+      "answer": 42.0,
+      "display_answer": "$42.00",
+      "unit": "dollars",
+      "explanation": "Multiply $100.00 by 0.4 for the discount, then by 1.05 to add sales tax. Round the result to $42.00."
+    },
+    {
+      "id": "PERCENT-REVIEW-024",
+      "topic": "Discount and tax",
+      "difficulty": "medium",
+      "prompt": "A trampoline was originally priced at $100 but went on sale for 60% off. If Emmett bought the trampoline and paid 5% sales tax, how much did he pay in total?",
+      "answer": 42.0,
+      "display_answer": "$42.00",
+      "unit": "dollars",
+      "explanation": "Multiply $100.00 by 0.4 for the discount, then by 1.05 to add sales tax. Round the result to $42.00."
+    },
+    {
+      "id": "PERCENT-REVIEW-025",
+      "topic": "Tax and tip",
+      "difficulty": "medium",
+      "prompt": "Franklin treated his sister to lunch while visiting her in Ashland. Their lunch cost $75, and the sales tax in Ashland is 8%. If Franklin left a 20% tip on the $75, how much in total did he pay?",
+      "answer": 96.0,
+      "display_answer": "$96.00",
+      "unit": "dollars",
+      "explanation": "Tax and tip are both based on $75.00. Multiply by 1.28 to get $96.00."
+    },
+    {
+      "id": "PERCENT-REVIEW-026",
+      "topic": "Successive percent changes",
+      "difficulty": "medium",
+      "prompt": "A garden store purchased a lawn mower and marked it up 160% from the original cost of $82.67. A week later, the store placed the lawn mower on sale for 10% off. What was the discount price?",
+      "answer": 193.45,
+      "display_answer": "$193.45",
+      "unit": "dollars",
+      "explanation": "Multiply $82.67 by 2.6 for the markup, then by 0.9 to apply the discount. Round the result to $193.45."
+    },
+    {
+      "id": "PERCENT-REVIEW-027",
+      "topic": "Tax and tip",
+      "difficulty": "medium",
+      "prompt": "In Richmond, Chloe ordered $40 worth of sushi. She knew that when the bill came, she would need to pay Richmond sales tax of 5% and would want to leave a 20% tip on the original $40. Including tax and tip, how much did Chloe's meal cost?",
+      "answer": 50.0,
+      "display_answer": "$50.00",
+      "unit": "dollars",
+      "explanation": "Tax and tip are both based on $40.00. Multiply by 1.25 to get $50.00."
+    },
+    {
+      "id": "PERCENT-REVIEW-028",
+      "topic": "Discount and tax",
+      "difficulty": "medium",
+      "prompt": "Lindsey bought a picnic basket originally priced at $40 but on sale for 50% off. After 10% sales tax, what was the total cost?",
+      "answer": 22.0,
+      "display_answer": "$22.00",
+      "unit": "dollars",
+      "explanation": "Multiply $40.00 by 0.5 for the discount, then by 1.1 to add sales tax. Round the result to $22.00."
+    },
+    {
+      "id": "PERCENT-REVIEW-029",
+      "topic": "Tax and tip",
+      "difficulty": "medium",
+      "prompt": "Ling and her family ordered takeout that cost $50. Ling paid 4% sales tax and left a 10% tip on $50. What was the total cost?",
+      "answer": 57.0,
+      "display_answer": "$57.00",
+      "unit": "dollars",
+      "explanation": "Tax and tip are both based on $50.00. Multiply by 1.14 to get $57.00."
+    },
+    {
+      "id": "PERCENT-REVIEW-030",
+      "topic": "Discount and tax",
+      "difficulty": "medium",
+      "prompt": "Johnny bought an oil painting originally priced at $80 but on sale for 50% off. After 10% sales tax, what was the total cost?",
+      "answer": 44.0,
+      "display_answer": "$44.00",
+      "unit": "dollars",
+      "explanation": "Multiply $80.00 by 0.5 for the discount, then by 1.1 to add sales tax. Round the result to $44.00."
     }
   ]
 }
